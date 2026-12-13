@@ -494,7 +494,7 @@
                         placeholder="搜尋 (Radar, PMIC, Yield, SBL, Defect, OpEx, FDE...)" 
                         data-i18n-ph="search-placeholder">
                     <div class="absolute inset-y-0 right-1.5 flex items-center">
-                        <span id="resultCountBadge" class="text-[11px] px-2 py-0.5 rounded-lg bg-sky-500/20 text-sky-300 font-mono font-medium">16 項</span>
+                        <span id="resultCountBadge" class="text-[11px] px-2 py-0.5 rounded-lg bg-sky-500/20 text-sky-300 font-mono font-medium">17 項</span>
                     </div>
                 </div>
             </div>
@@ -800,7 +800,7 @@
                         <p class="text-xs text-slate-400" data-i18n="sec2a-sub">半導體元件物理、射頻/類比電路、77GHz 雷達 SOC、記憶體與電源管理晶片</p>
                     </div>
                 </div>
-                <span class="text-xs text-slate-500 font-mono">6 Portals</span>
+                <span class="text-xs text-slate-500 font-mono">7 Portals</span>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -916,6 +916,92 @@
                                     📋
                                 </button>
                                 <a href="https://sinliongtoo.github.io/mosfet-carrier-flow/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold transition-all">
+                                    <span data-i18n="btn-open">開啟站台</span>
+                                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 5B: 5nm · 3nm · 2nm Transistor Architecture Animation -->
+                <article class="portal-card rounded-2xl overflow-hidden flex flex-col group" data-tags="transistor 5nm 3nm 2nm finfet gaa nanosheet mosfet planar gate process scaling animation 電晶體 奈米片 先進製程 元件物理">
+                    <div class="px-4 py-2.5 bg-slate-900/60 border-b border-slate-800/80 flex items-center justify-between">
+                        <span class="badge-pill bg-teal-950 text-teal-400 border border-teal-800/60 font-mono text-[11px]" data-i18n="tag-dev7">
+                            先進製程 · FinFET / GAA
+                        </span>
+                        <span class="text-[11px] font-mono text-teal-300 bg-teal-500/10 border border-teal-500/30 px-2 py-0.5 rounded-md font-semibold">
+                            5nm · 3nm · 2nm
+                        </span>
+                    </div>
+
+                    <div class="svg-canvas bg-gradient-to-br from-teal-950/40 via-slate-900 to-slate-950 flex items-center justify-center">
+                        <svg class="w-full h-full" viewBox="0 0 360 135" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Stage 1: Planar MOSFET -->
+                            <g transform="translate(14, 14)">
+                                <rect x="0" y="0" width="90" height="106" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1.2"/>
+                                <text x="45" y="15" text-anchor="middle" fill="#7dd3fc" font-size="7" font-weight="bold" font-family="monospace">PLANAR</text>
+                                <!-- Gate on top -->
+                                <rect x="26" y="34" width="38" height="12" rx="2" fill="#b45309" fill-opacity="0.5" stroke="#fbbf24" stroke-width="1.4"/>
+                                <!-- Channel + Substrate -->
+                                <rect x="10" y="49" width="70" height="34" rx="3" fill="#1e3a8a" fill-opacity="0.35" stroke="#60a5fa" stroke-width="1.2"/>
+                                <rect x="26" y="49" width="38" height="6" rx="1" fill="#22d3ee" fill-opacity="0.55"/>
+                                <text x="45" y="98" text-anchor="middle" fill="#67e8f9" font-size="6.5" font-family="monospace">1-SIDE GATE</text>
+                            </g>
+
+                            <!-- Arrow 1 -> 2 -->
+                            <line x1="108" y1="67" x2="124" y2="67" stroke="#22d3ee" stroke-width="1.8"/>
+                            <path d="M120 63 L125 67 L120 71" stroke="#22d3ee" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+                            <!-- Stage 2: 5nm / 3nm FinFET -->
+                            <g transform="translate(131, 14)">
+                                <rect x="0" y="0" width="98" height="106" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1.2"/>
+                                <text x="49" y="15" text-anchor="middle" fill="#fde68a" font-size="7" font-weight="bold" font-family="monospace">5nm/3nm FinFET</text>
+                                <!-- Gate wrapping 3 sides -->
+                                <path d="M27 78 V32 Q27 28 31 28 H67 Q71 28 71 32 V78" fill="#b45309" fill-opacity="0.35" stroke="#fbbf24" stroke-width="1.6"/>
+                                <!-- Vertical Si Fin -->
+                                <rect x="42" y="38" width="14" height="45" rx="2" fill="#0e7490" fill-opacity="0.7" stroke="#22d3ee" stroke-width="1.4"/>
+                                <!-- Substrate Base -->
+                                <rect x="12" y="78" width="74" height="8" rx="2" fill="#1e3a8a" fill-opacity="0.45" stroke="#60a5fa" stroke-width="1"/>
+                                <text x="49" y="98" text-anchor="middle" fill="#fde68a" font-size="6.5" font-family="monospace">3-SIDE FIN GATE</text>
+                            </g>
+
+                            <!-- Arrow 2 -> 3 -->
+                            <line x1="233" y1="67" x2="249" y2="67" stroke="#22d3ee" stroke-width="1.8"/>
+                            <path d="M245 63 L250 67 L245 71" stroke="#22d3ee" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+                            <!-- Stage 3: 2nm GAA Nanosheet -->
+                            <g transform="translate(256, 14)">
+                                <rect x="0" y="0" width="90" height="106" rx="6" fill="#0f172a" stroke="#14b8a6" stroke-width="1.4"/>
+                                <text x="45" y="15" text-anchor="middle" fill="#5eead4" font-size="7" font-weight="bold" font-family="monospace">2nm GAA NS</text>
+                                <!-- All-Around Gate Block -->
+                                <rect x="14" y="25" width="62" height="58" rx="4" fill="#b45309" fill-opacity="0.4" stroke="#fbbf24" stroke-width="1.6"/>
+                                <!-- 3 Stacked Horizontal Nanosheets -->
+                                <rect x="22" y="32" width="46" height="9" rx="2" fill="#0e7490" fill-opacity="0.85" stroke="#22d3ee" stroke-width="1.3"/>
+                                <rect x="22" y="49" width="46" height="9" rx="2" fill="#0e7490" fill-opacity="0.85" stroke="#22d3ee" stroke-width="1.3"/>
+                                <rect x="22" y="66" width="46" height="9" rx="2" fill="#0e7490" fill-opacity="0.85" stroke="#22d3ee" stroke-width="1.3"/>
+                                <text x="45" y="98" text-anchor="middle" fill="#5eead4" font-size="6.5" font-weight="bold" font-family="monospace">4-SIDE ALL-AROUND</text>
+                            </g>
+                        </svg>
+                    </div>
+
+                    <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+                        <div>
+                            <h3 class="text-base font-bold text-slate-100 group-hover:text-teal-400 transition-colors" data-i18n="title-dev7">
+                                5nm · 3nm · 2nm 電晶體結構動畫影片
+                            </h3>
+                            <p class="text-xs text-slate-400 mt-2 leading-relaxed" data-i18n="desc-dev7">
+                                互動式動畫影片解析 5nm、3nm、2nm 電晶體結構、關鍵參數與製程演進，完整對照傳統平面 MOSFET、FinFET 到 GAA 奈米片（附中英雙語字幕與旁白）。
+                            </p>
+                        </div>
+
+                        <div class="pt-3 border-t border-slate-800/80 flex items-center justify-between">
+                            <span class="text-[11px] font-mono text-slate-500">transistor-5nm-3nm-2nm</span>
+                            <div class="flex items-center gap-2">
+                                <button onclick="copyToClipboard('https://sinliongtoo.github.io/transistor-5nm-3nm-2nm/', this)" class="p-1.5 rounded-lg border border-slate-700/60 hover:border-slate-500 text-slate-400 hover:text-white text-xs transition-colors" title="複製連結 / Copy URL">
+                                    📋
+                                </button>
+                                <a href="https://sinliongtoo.github.io/transistor-5nm-3nm-2nm/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-teal-600 hover:bg-teal-500 text-white text-xs font-semibold transition-all">
                                     <span data-i18n="btn-open">開啟站台</span>
                                     <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
                                 </a>
@@ -2067,7 +2153,7 @@
                     github.com/SinLiongToo
                 </a>
                 <span>•</span>
-                <span class="text-emerald-400">● 16 Portals Active</span>
+                <span class="text-emerald-400">● 17 Portals Active</span>
             </div>
         </div>
     </footer>
@@ -2114,6 +2200,7 @@
                 "title-dev4": "Memory Notes · 記憶體知識地圖",
                 "title-dev5": "PMIC Notes · 電源管理 IC 知識地圖",
                 "title-dev6": "MCU Notes · 車用與高精度類比 MCU 知識地圖",
+                "title-dev7": "5nm · 3nm · 2nm 電晶體結構動畫影片",
                 "title-test1": "半導體跨站測試覆蓋優化 SOP",
                 "title-test2": "半導體良率改善分析工具與實務方法論",
                 "title-dash1": "CSV Parser for TP Release：測試程式發布與參數偏移分析儀表板",
@@ -2132,6 +2219,7 @@
                 "tag-dev4": "記憶體架構 · 知識地圖",
                 "tag-dev5": "電源管理 · 轉換器拓撲",
                 "tag-dev6": "車用微控 · 類比前端 AFE",
+                "tag-dev7": "先進製程 · FinFET / GAA",
                 "tag-test1": "測試工程 · 跨站覆蓋 SOP",
                 "tag-test2": "製程良率 · 實務分析方法論",
                 "tag-dash1": "測試工程 · 程式發布驗證",
@@ -2150,6 +2238,7 @@
                 "desc-dev4": "SRAM 6T、DRAM 1T1C、3D NAND Flash 垂直堆疊技術及新世代非揮發性記憶體 (MRAM / RRAM) 的架構深探。",
                 "desc-dev5": "Buck / Boost 降升壓轉換器、LDO 低壓降穩壓器、電感電流迴路與電源能效 (Power Efficiency) 深度分析。",
                 "desc-dev6": "車用微控制器與高精度類比 PMIC 整合：Arm Cortex-M 微架構、雙通道 16-bit ΔΣ ADC 類比前端 (AFE)、車用電池管理 (BMS/IBS) 與 ISO 26262 ASIL-C 功能安全。",
+                "desc-dev7": "互動式動畫影片解析 5nm、3nm、2nm 電晶體結構、關鍵參數與製程演進，完整對照傳統平面 MOSFET、FinFET 到 GAA 奈米片（附中英雙語字幕與旁白）。",
                 "desc-test1": "晶圓針測 (CP/Wafer Sort)、封裝成品測試 (FT)、系統級測試 (SLT) 之間故障模型互補覆蓋、測試時間縮減與防漏指南。",
                 "desc-test2": "晶圓圖缺陷群聚辨識、帕雷托分析 (Pareto 80/20)、帕松模型 (Poisson Yield Model)、根本原因分析 (RCA) 與良率爬坡實戰。",
                 "desc-dash1": "專為半導體測試程式 (TP) 發布打造的 Sanity Check 與參數偏移分析儀表板：支援跨版本 CSV 測試紀錄快速對比、測試項目自動配對、Cat A/B/C 參數飄移檢測與 Cpk < 1.67 風險預警。",
@@ -2172,7 +2261,7 @@
                 "hero-title": "Masa Hsin-Lung Tu <span class='bg-gradient-to-r from-sky-400 via-indigo-300 to-emerald-400 bg-clip-text text-transparent'>Engineering & Innovation Portal</span>",
                 "hero-desc": "Integrated engineering hub spanning Semiconductor Physics ➔ Circuit & Chip Architecture ➔ Test Coverage & Yield Engineering ➔ Lean Six Sigma Management ➔ Enterprise Agentic AI & Financial OpEx Strategy.",
                 "search-placeholder": "Find (Radar, PMIC, Yield, SBL, Defect, OpEx, FDE...)",
-                "filter-all": "All (16)",
+                "filter-all": "All (17)",
                 "filter-cv": "I. CV & Lean Six Sigma",
                 "filter-device": "II-A. Device & Circuit Systems",
                 "filter-test": "II-B. Test & Yield Improvement",
@@ -2199,6 +2288,7 @@
                 "title-dev4": "Memory Notes · Knowledge Map",
                 "title-dev5": "PMIC Notes · Power Management IC Map",
                 "title-dev6": "MCU Notes · Automotive & Precision Analog MCU Map",
+                "title-dev7": "5nm · 3nm · 2nm Transistor Architecture Animation",
                 "title-test1": "Semiconductor Test Coverage SOP",
                 "title-test2": "Semiconductor Yield Improvement Playbook",
                 "title-dash1": "CSV Parser for TP Release & Sanity Shift Dashboard",
@@ -2217,6 +2307,7 @@
                 "tag-dev4": "Memory Systems · Knowledge Map",
                 "tag-dev5": "Power Management · Topologies",
                 "tag-dev6": "Automotive MCU · Precision Analog",
+                "tag-dev7": "Advanced Node · FinFET / GAA",
                 "tag-test1": "Test Engineering · SOP",
                 "tag-test2": "Foundry Yield · Methodology",
                 "tag-dash1": "Test Engineering · TP Release",
@@ -2235,6 +2326,7 @@
                 "desc-dev4": "Architectural breakdown across SRAM 6T, DRAM 1T1C cells, 3D NAND flash vertical tiers, and emerging non-volatile memories.",
                 "desc-dev5": "DC-DC Buck/Boost converters, LDO regulators, inductor current loops, and power conversion efficiency analysis.",
                 "desc-dev6": "Automotive MCU & precision analog PMIC integration: Arm Cortex-M core, dual-channel 16-bit ΔΣ ADC analog front-end (AFE), Battery Management Systems (BMS/IBS), and ISO 26262 ASIL-C functional safety.",
+                "desc-dev7": "Animated visual guide to 5nm, 3nm, and 2nm transistor architectures, key parameters, and fabrication processes—comparing Planar MOSFET, FinFET, and GAA Nanosheet with bilingual narration.",
                 "desc-test1": "Multi-stage test coverage optimization across Wafer Sort (CP), Final Test (FT), and System Level Test (SLT) with test-time reduction.",
                 "desc-test2": "Wafer map spatial defect clustering, Pareto 80/20 analysis, Poisson yield models, root cause analysis (RCA), and rapid yield ramp.",
                 "desc-dash1": "Executive sanity check and test parameter shift analyzer for semiconductor Test Program (TP) release: compares test log CSVs across revisions, detects Cat A/B/C shifts, and highlights Cpk < 1.67 risks.",

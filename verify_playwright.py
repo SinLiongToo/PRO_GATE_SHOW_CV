@@ -24,18 +24,21 @@ def run_verification():
         test_title_zh = page.locator('[data-i18n="title-test1"]').text_content().strip()
         financial_title_zh = page.locator('[data-i18n="title-ai2"]').text_content().strip()
         mcu_title_zh = page.locator('[data-i18n="title-dev6"]').text_content().strip()
+        transistor_title_zh = page.locator('[data-i18n="title-dev7"]').text_content().strip()
         print(f"Yield Title (ZH): {yield_title_zh}")
         print(f"Test Title (ZH): {test_title_zh}")
         print(f"Financial Title (ZH): {financial_title_zh}")
         print(f"MCU Title (ZH): {mcu_title_zh}")
+        print(f"Transistor Title (ZH): {transistor_title_zh}")
         assert "良率" in yield_title_zh, "Failed: Chinese title for Yield not found"
         assert "測試" in test_title_zh, "Failed: Chinese title for Test not found"
         assert "財務" in financial_title_zh, "Failed: Chinese title for Financial not found"
         assert "車用" in mcu_title_zh, "Failed: Chinese title for MCU not found"
+        assert "電晶體" in transistor_title_zh, "Failed: Chinese title for Transistor not found"
 
         total_cards_zh = page.locator('article.portal-card').count()
         print(f"Total cards found: {total_cards_zh}")
-        assert total_cards_zh == 16, f"Expected 16 cards, got {total_cards_zh}"
+        assert total_cards_zh == 17, f"Expected 17 cards, got {total_cards_zh}"
 
         # 2. Click Language Toggle to English
         print("\n--- 2. Toggling Language to English ---")
@@ -72,9 +75,9 @@ def run_verification():
         assert "SBL Hold Rate" in dash2_title_en, "Expected 'SBL Hold Rate' in title"
         assert "CQC Defect Map" in dash3_title_en, "Expected 'CQC Defect Map' in title"
 
-        # Check all 16 card titles in EN
+        # Check all 17 card titles in EN
         titles = page.locator('article h3').all_text_contents()
-        print(f"\nAll 16 Card Titles in English:")
+        print(f"\nAll 17 Card Titles in English:")
         for idx, t in enumerate(titles, 1):
             t_clean = t.strip()
             has_chinese = bool(chinese_char_pattern.search(t_clean))
@@ -84,7 +87,7 @@ def run_verification():
         # Check result count badge in EN
         badge_en = page.locator("#resultCountBadge").text_content().strip()
         print(f"Badge in EN: {badge_en}")
-        assert "16 Items" in badge_en, f"Expected '16 Items' in badge, got {badge_en}"
+        assert "17 Items" in badge_en, f"Expected '17 Items' in badge, got {badge_en}"
 
         page.screenshot(path="playwright_en_verification.png", full_page=True)
 
@@ -118,7 +121,7 @@ def run_verification():
         page.wait_for_timeout(200)
         all_visible = page.locator('article:visible').count()
         print(f"Filter 'all' -> visible cards: {all_visible}")
-        assert all_visible == 16, f"Expected 16 cards visible for 'all', got {all_visible}"
+        assert all_visible == 17, f"Expected 17 cards visible for 'all', got {all_visible}"
 
         # 4. Test Theme Toggle & Light Mode Contrast
         print("\n--- 4. Testing Theme Toggle & Light Mode Contrast ---")
@@ -152,7 +155,7 @@ def run_verification():
         assert "財務" in financial_title_zh_again
 
         browser.close()
-        print("\nALL 16 CARDS, CATEGORY FILTERS, AND LIGHT MODE TESTS PASSED SUCCESSFULLY! ✅")
+        print("\nALL 17 CARDS, CATEGORY FILTERS, AND LIGHT MODE TESTS PASSED SUCCESSFULLY! ✅")
 
 if __name__ == '__main__':
     run_verification()
