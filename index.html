@@ -494,7 +494,7 @@
                         placeholder="搜尋 (Radar, PMIC, Yield, SBL, Defect, OpEx, FDE...)" 
                         data-i18n-ph="search-placeholder">
                     <div class="absolute inset-y-0 right-1.5 flex items-center">
-                        <span id="resultCountBadge" class="text-[11px] px-2 py-0.5 rounded-lg bg-sky-500/20 text-sky-300 font-mono font-medium">17 項</span>
+                        <span id="resultCountBadge" class="text-[11px] px-2 py-0.5 rounded-lg bg-sky-500/20 text-sky-300 font-mono font-medium">18 項</span>
                     </div>
                 </div>
             </div>
@@ -800,7 +800,7 @@
                         <p class="text-xs text-slate-400" data-i18n="sec2a-sub">半導體元件物理、射頻/類比電路、77GHz 雷達 SOC、記憶體與電源管理晶片</p>
                     </div>
                 </div>
-                <span class="text-xs text-slate-500 font-mono">7 Portals</span>
+                <span class="text-xs text-slate-500 font-mono">8 Portals</span>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -1002,6 +1002,83 @@
                                     📋
                                 </button>
                                 <a href="https://sinliongtoo.github.io/transistor-5nm-3nm-2nm/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-teal-600 hover:bg-teal-500 text-white text-xs font-semibold transition-all">
+                                    <span data-i18n="btn-open">開啟站台</span>
+                                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 5C: CMOS SOI · BCD-SOI PMIC Animated Explainer -->
+                <article class="portal-card rounded-2xl overflow-hidden flex flex-col group" data-tags="cmos soi bcd-soi pmic box dti ldmos adas automotive ai data center power management foundry animation 絕緣層上覆矽 電源管理 車用 資料中心 製程 動畫">
+                    <div class="px-4 py-2.5 bg-slate-900/60 border-b border-slate-800/80 flex items-center justify-between">
+                        <span class="badge-pill bg-purple-950 text-purple-400 border border-purple-800/60 font-mono text-[11px]" data-i18n="tag-dev8">
+                            CMOS SOI · BCD-SOI 製程
+                        </span>
+                        <span class="text-[11px] font-mono text-purple-300 bg-purple-500/10 border border-purple-500/30 px-2 py-0.5 rounded-md font-semibold">
+                            BCD-SOI PMIC
+                        </span>
+                    </div>
+
+                    <div class="svg-canvas bg-gradient-to-br from-purple-950/40 via-slate-900 to-slate-950 flex items-center justify-center">
+                        <svg class="w-full h-full" viewBox="0 0 360 135" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Top Application Banner -->
+                            <text x="180" y="16" text-anchor="middle" fill="#e9d5ff" font-size="7.2" font-weight="bold" font-family="monospace">ADAS · AI DATA CENTER PMIC (ZERO LATCH-UP)</text>
+
+                            <!-- Left Island: Bipolar Analog -->
+                            <rect x="26" y="26" width="84" height="52" rx="4" fill="#0f172a" stroke="#38bdf8" stroke-width="1.3"/>
+                            <rect x="34" y="34" width="68" height="14" rx="2" fill="#0369a1" fill-opacity="0.45" stroke="#38bdf8" stroke-width="1"/>
+                            <text x="68" y="44" text-anchor="middle" fill="#7dd3fc" font-size="6.8" font-weight="bold" font-family="monospace">BIPOLAR</text>
+                            <text x="68" y="64" text-anchor="middle" fill="#93c5fd" font-size="6" font-family="monospace">ANALOG / REF</text>
+
+                            <!-- DTI Wall 1 -->
+                            <rect x="115" y="24" width="10" height="58" rx="1.5" fill="#7e22ce" fill-opacity="0.65" stroke="#c084fc" stroke-width="1.3"/>
+                            <text x="120" y="55" text-anchor="middle" fill="#f3e8ff" font-size="5.5" font-weight="bold" font-family="monospace" transform="rotate(-90 120 55)">DTI</text>
+
+                            <!-- Center Island: CMOS Logic -->
+                            <rect x="130" y="26" width="88" height="52" rx="4" fill="#0f172a" stroke="#22d3ee" stroke-width="1.3"/>
+                            <rect x="138" y="34" width="72" height="14" rx="2" fill="#0e7490" fill-opacity="0.5" stroke="#22d3ee" stroke-width="1"/>
+                            <text x="174" y="44" text-anchor="middle" fill="#67e8f9" font-size="6.8" font-weight="bold" font-family="monospace">CMOS LOGIC</text>
+                            <text x="174" y="64" text-anchor="middle" fill="#a5f3fc" font-size="6" font-family="monospace">CTRL / DIGITAL</text>
+
+                            <!-- DTI Wall 2 -->
+                            <rect x="223" y="24" width="10" height="58" rx="1.5" fill="#7e22ce" fill-opacity="0.65" stroke="#c084fc" stroke-width="1.3"/>
+                            <text x="228" y="55" text-anchor="middle" fill="#f3e8ff" font-size="5.5" font-weight="bold" font-family="monospace" transform="rotate(-90 228 55)">DTI</text>
+
+                            <!-- Right Island: HV LDMOS Power Stage -->
+                            <rect x="238" y="26" width="96" height="52" rx="4" fill="#0f172a" stroke="#fbbf24" stroke-width="1.4"/>
+                            <rect x="246" y="34" width="80" height="14" rx="2" fill="#b45309" fill-opacity="0.45" stroke="#fbbf24" stroke-width="1"/>
+                            <text x="286" y="44" text-anchor="middle" fill="#fde68a" font-size="6.8" font-weight="bold" font-family="monospace">HV LDMOS</text>
+                            <text x="286" y="64" text-anchor="middle" fill="#fef3c7" font-size="6" font-family="monospace">48V / 60V POWER</text>
+
+                            <!-- Continuous Buried Oxide (BOX) Isolation Layer -->
+                            <rect x="20" y="82" width="320" height="18" rx="3" fill="#6b21a8" fill-opacity="0.55" stroke="#c084fc" stroke-width="1.4"/>
+                            <text x="180" y="94" text-anchor="middle" fill="#f3e8ff" font-size="7" font-weight="bold" font-family="monospace">BURIED OXIDE (BOX · SiO₂ DIELECTRIC ISOLATION)</text>
+
+                            <!-- Handle Silicon Substrate -->
+                            <rect x="20" y="103" width="320" height="19" rx="3" fill="#0f172a" stroke="#475569" stroke-width="1.2"/>
+                            <text x="180" y="115" text-anchor="middle" fill="#94a3b8" font-size="6.8" font-family="monospace">HANDLE SILICON SUBSTRATE</text>
+                        </svg>
+                    </div>
+
+                    <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+                        <div>
+                            <h3 class="text-base font-bold text-slate-100 group-hover:text-purple-400 transition-colors" data-i18n="title-dev8">
+                                CMOS SOI · BCD-SOI PMIC 動畫影片 — 車用 ADAS 與 AI 資料中心
+                            </h3>
+                            <p class="text-xs text-slate-400 mt-2 leading-relaxed" data-i18n="desc-dev8">
+                                互動式動畫影片解析絕緣層上覆矽 (SOI)、埋藏氧化層 (BOX)、深溝槽隔離 (DTI) 與高壓 LDMOS 結構，深入車用 ADAS 與 AI 資料中心 PMIC 及晶圓代工節點應用。
+                            </p>
+                        </div>
+
+                        <div class="pt-3 border-t border-slate-800/80 flex items-center justify-between">
+                            <span class="text-[11px] font-mono text-slate-500">bcd-soi-pmic</span>
+                            <div class="flex items-center gap-2">
+                                <button onclick="copyToClipboard('https://sinliongtoo.github.io/transistor-5nm-3nm-2nm/bcd-soi-pmic.html', this)" class="p-1.5 rounded-lg border border-slate-700/60 hover:border-slate-500 text-slate-400 hover:text-white text-xs transition-colors" title="複製連結 / Copy URL">
+                                    📋
+                                </button>
+                                <a href="https://sinliongtoo.github.io/transistor-5nm-3nm-2nm/bcd-soi-pmic.html" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-purple-600 hover:bg-purple-500 text-white text-xs font-semibold transition-all">
                                     <span data-i18n="btn-open">開啟站台</span>
                                     <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
                                 </a>
@@ -2153,7 +2230,7 @@
                     github.com/SinLiongToo
                 </a>
                 <span>•</span>
-                <span class="text-emerald-400">● 17 Portals Active</span>
+                <span class="text-emerald-400">● 18 Portals Active</span>
             </div>
         </div>
     </footer>
@@ -2201,6 +2278,7 @@
                 "title-dev5": "PMIC Notes · 電源管理 IC 知識地圖",
                 "title-dev6": "MCU Notes · 車用與高精度類比 MCU 知識地圖",
                 "title-dev7": "5nm · 3nm · 2nm 電晶體結構動畫影片",
+                "title-dev8": "CMOS SOI · BCD-SOI PMIC 動畫影片 — 車用 ADAS 與 AI 資料中心",
                 "title-test1": "半導體跨站測試覆蓋優化 SOP",
                 "title-test2": "半導體良率改善分析工具與實務方法論",
                 "title-dash1": "CSV Parser for TP Release：測試程式發布與參數偏移分析儀表板",
@@ -2220,6 +2298,7 @@
                 "tag-dev5": "電源管理 · 轉換器拓撲",
                 "tag-dev6": "車用微控 · 類比前端 AFE",
                 "tag-dev7": "先進製程 · FinFET / GAA",
+                "tag-dev8": "CMOS SOI · BCD-SOI 製程",
                 "tag-test1": "測試工程 · 跨站覆蓋 SOP",
                 "tag-test2": "製程良率 · 實務分析方法論",
                 "tag-dash1": "測試工程 · 程式發布驗證",
@@ -2239,6 +2318,7 @@
                 "desc-dev5": "Buck / Boost 降升壓轉換器、LDO 低壓降穩壓器、電感電流迴路與電源能效 (Power Efficiency) 深度分析。",
                 "desc-dev6": "車用微控制器與高精度類比 PMIC 整合：Arm Cortex-M 微架構、雙通道 16-bit ΔΣ ADC 類比前端 (AFE)、車用電池管理 (BMS/IBS) 與 ISO 26262 ASIL-C 功能安全。",
                 "desc-dev7": "互動式動畫影片解析 5nm、3nm、2nm 電晶體結構、關鍵參數與製程演進，完整對照傳統平面 MOSFET、FinFET 到 GAA 奈米片（附中英雙語字幕與旁白）。",
+                "desc-dev8": "互動式動畫影片解析絕緣層上覆矽 (SOI)、埋藏氧化層 (BOX)、深溝槽隔離 (DTI) 與高壓 LDMOS 結構，深入車用 ADAS 與 AI 資料中心 PMIC 及晶圓代工節點應用。",
                 "desc-test1": "晶圓針測 (CP/Wafer Sort)、封裝成品測試 (FT)、系統級測試 (SLT) 之間故障模型互補覆蓋、測試時間縮減與防漏指南。",
                 "desc-test2": "晶圓圖缺陷群聚辨識、帕雷托分析 (Pareto 80/20)、帕松模型 (Poisson Yield Model)、根本原因分析 (RCA) 與良率爬坡實戰。",
                 "desc-dash1": "專為半導體測試程式 (TP) 發布打造的 Sanity Check 與參數偏移分析儀表板：支援跨版本 CSV 測試紀錄快速對比、測試項目自動配對、Cat A/B/C 參數飄移檢測與 Cpk < 1.67 風險預警。",
@@ -2261,7 +2341,7 @@
                 "hero-title": "Masa Hsin-Lung Tu <span class='bg-gradient-to-r from-sky-400 via-indigo-300 to-emerald-400 bg-clip-text text-transparent'>Engineering & Innovation Portal</span>",
                 "hero-desc": "Integrated engineering hub spanning Semiconductor Physics ➔ Circuit & Chip Architecture ➔ Test Coverage & Yield Engineering ➔ Lean Six Sigma Management ➔ Enterprise Agentic AI & Financial OpEx Strategy.",
                 "search-placeholder": "Find (Radar, PMIC, Yield, SBL, Defect, OpEx, FDE...)",
-                "filter-all": "All (17)",
+                "filter-all": "All (18)",
                 "filter-cv": "I. CV & Lean Six Sigma",
                 "filter-device": "II-A. Device & Circuit Systems",
                 "filter-test": "II-B. Test & Yield Improvement",
@@ -2289,6 +2369,7 @@
                 "title-dev5": "PMIC Notes · Power Management IC Map",
                 "title-dev6": "MCU Notes · Automotive & Precision Analog MCU Map",
                 "title-dev7": "5nm · 3nm · 2nm Transistor Architecture Animation",
+                "title-dev8": "CMOS SOI · BCD-SOI PMIC Animated Explainer — ADAS & AI Data Center",
                 "title-test1": "Semiconductor Test Coverage SOP",
                 "title-test2": "Semiconductor Yield Improvement Playbook",
                 "title-dash1": "CSV Parser for TP Release & Sanity Shift Dashboard",
@@ -2308,6 +2389,7 @@
                 "tag-dev5": "Power Management · Topologies",
                 "tag-dev6": "Automotive MCU · Precision Analog",
                 "tag-dev7": "Advanced Node · FinFET / GAA",
+                "tag-dev8": "CMOS SOI · BCD-SOI Process",
                 "tag-test1": "Test Engineering · SOP",
                 "tag-test2": "Foundry Yield · Methodology",
                 "tag-dash1": "Test Engineering · TP Release",
@@ -2327,6 +2409,7 @@
                 "desc-dev5": "DC-DC Buck/Boost converters, LDO regulators, inductor current loops, and power conversion efficiency analysis.",
                 "desc-dev6": "Automotive MCU & precision analog PMIC integration: Arm Cortex-M core, dual-channel 16-bit ΔΣ ADC analog front-end (AFE), Battery Management Systems (BMS/IBS), and ISO 26262 ASIL-C functional safety.",
                 "desc-dev7": "Animated visual guide to 5nm, 3nm, and 2nm transistor architectures, key parameters, and fabrication processes—comparing Planar MOSFET, FinFET, and GAA Nanosheet with bilingual narration.",
+                "desc-dev8": "Animated visual explainer of Silicon-on-Insulator (SOI), Buried Oxide (BOX), Deep Trench Isolation (DTI), and high-voltage LDMOS for automotive ADAS, AI data center PMICs, and foundry nodes.",
                 "desc-test1": "Multi-stage test coverage optimization across Wafer Sort (CP), Final Test (FT), and System Level Test (SLT) with test-time reduction.",
                 "desc-test2": "Wafer map spatial defect clustering, Pareto 80/20 analysis, Poisson yield models, root cause analysis (RCA), and rapid yield ramp.",
                 "desc-dash1": "Executive sanity check and test parameter shift analyzer for semiconductor Test Program (TP) release: compares test log CSVs across revisions, detects Cat A/B/C shifts, and highlights Cpk < 1.67 risks.",
