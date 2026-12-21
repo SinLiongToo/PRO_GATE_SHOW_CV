@@ -494,7 +494,7 @@
                         placeholder="搜尋 (Radar, PMIC, Yield, SBL, Defect, OpEx, FDE...)" 
                         data-i18n-ph="search-placeholder">
                     <div class="absolute inset-y-0 right-1.5 flex items-center">
-                        <span id="resultCountBadge" class="text-[11px] px-2 py-0.5 rounded-lg bg-sky-500/20 text-sky-300 font-mono font-medium">19 項</span>
+                        <span id="resultCountBadge" class="text-[11px] px-2 py-0.5 rounded-lg bg-sky-500/20 text-sky-300 font-mono font-medium">20 項</span>
                     </div>
                 </div>
             </div>
@@ -1659,10 +1659,10 @@
                         <p class="text-xs text-slate-400" data-i18n="sec2b-sub">半導體跨站測試覆蓋率最佳化 (CP / FT / SLT) 與晶圓良率改善實務指南</p>
                     </div>
                 </div>
-                <span class="text-xs text-slate-500 font-mono">2 Portals</span>
+                <span class="text-xs text-slate-500 font-mono">3 Portals</span>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
 
                 <!-- Card 9: Test Coverage SOP -->
                 <article class="portal-card rounded-2xl overflow-hidden flex flex-col group" data-tags="test coverage sop cp ft slt ate wafer sort fault model dft 測試覆蓋率 晶圓測試 封裝測試">
@@ -1789,6 +1789,93 @@
                                     📋
                                 </button>
                                 <a href="https://sinliongtoo.github.io/semiconductor-yield-improvement-playbook/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-amber-600 hover:bg-amber-500 text-white text-xs font-semibold transition-all">
+                                    <span data-i18n="btn-open">開啟站台</span>
+                                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 10B: Wafer Process & Wafer Sort — Animated Explainers -->
+                <article class="portal-card rounded-2xl overflow-hidden flex flex-col group" data-tags="wafer process wafer sort animated explainers fab feol beol advantest v93000 prober probe card stdf cp test 晶圓製程 晶圓針測 動畫 影片 探針卡 測試機">
+                    <div class="px-4 py-2.5 bg-slate-900/60 border-b border-slate-800/80 flex items-center justify-between">
+                        <span class="badge-pill bg-amber-950 text-amber-400 border border-amber-800/60 font-mono text-[11px]" data-i18n="tag-test3">
+                            晶圓製程 · 針測動畫解析
+                        </span>
+                        <span class="text-[11px] font-mono text-amber-300 bg-amber-500/10 border border-amber-500/30 px-2 py-0.5 rounded-md font-semibold">
+                            WAFER · V93000
+                        </span>
+                    </div>
+
+                    <div class="svg-canvas bg-gradient-to-br from-amber-950/40 via-slate-900 to-slate-950 flex items-center justify-center">
+                        <svg class="w-full h-full" viewBox="0 0 360 135" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Left Panel: Wafer & IC Fab Process -->
+                            <g transform="translate(14, 14)">
+                                <rect x="0" y="0" width="146" height="107" rx="7" fill="#0f172a" stroke="#f59e0b" stroke-width="1.4"/>
+                                <text x="73" y="16" text-anchor="middle" fill="#fde68a" font-size="7.5" font-weight="bold" font-family="monospace">WAFER FAB · 16 STEPS</text>
+                                <!-- BEOL Interconnect layers -->
+                                <rect x="20" y="27" width="106" height="9" rx="2" fill="#d97706" fill-opacity="0.55" stroke="#fbbf24" stroke-width="1"/>
+                                <text x="73" y="34" text-anchor="middle" fill="#fef3c7" font-size="5.8" font-family="monospace">BEOL · Cu METALS</text>
+                                <!-- Contacts / Vias -->
+                                <line x1="38" y1="36" x2="38" y2="48" stroke="#f59e0b" stroke-width="2"/>
+                                <line x1="73" y1="36" x2="73" y2="48" stroke="#f59e0b" stroke-width="2"/>
+                                <line x1="108" y1="36" x2="108" y2="48" stroke="#f59e0b" stroke-width="2"/>
+                                <!-- FEOL Gate / STI -->
+                                <rect x="20" y="48" width="106" height="16" rx="2" fill="#0369a1" fill-opacity="0.4" stroke="#38bdf8" stroke-width="1"/>
+                                <rect x="61" y="45" width="24" height="7" rx="1.5" fill="#fbbf24"/>
+                                <text x="73" y="60" text-anchor="middle" fill="#bae6fd" font-size="5.8" font-family="monospace">FEOL · LITHO / GATE</text>
+                                <!-- Silicon Wafer Substrate -->
+                                <rect x="20" y="68" width="106" height="16" rx="2" fill="#1e293b" stroke="#64748b" stroke-width="1"/>
+                                <text x="73" y="79" text-anchor="middle" fill="#cbd5e1" font-size="6" font-family="monospace">Si WAFER SUBSTRATE</text>
+                                <text x="73" y="98" text-anchor="middle" fill="#94a3b8" font-size="6.2" font-family="monospace">SAND ➔ INGOT ➔ DIE</text>
+                            </g>
+
+                            <!-- Transition Arrow -->
+                            <path d="M167 67H191M186 62L191 67L186 72" stroke="#f59e0b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+                            <!-- Right Panel: Wafer Sort (Advantest V93000) -->
+                            <g transform="translate(198, 14)">
+                                <rect x="0" y="0" width="148" height="107" rx="7" fill="#0f172a" stroke="#f59e0b" stroke-width="1.4"/>
+                                <text x="74" y="16" text-anchor="middle" fill="#fde68a" font-size="7.5" font-weight="bold" font-family="monospace">WAFER SORT · V93000</text>
+                                <!-- Test Head -->
+                                <rect x="24" y="24" width="100" height="16" rx="3" fill="#78350f" fill-opacity="0.6" stroke="#f59e0b" stroke-width="1.2"/>
+                                <text x="74" y="35" text-anchor="middle" fill="#fef3c7" font-size="6.2" font-weight="bold" font-family="monospace">TEST HEAD / PIN CARDS</text>
+                                <!-- Probe Card & Needles -->
+                                <rect x="40" y="45" width="68" height="7" rx="1.5" fill="#1e293b" stroke="#38bdf8" stroke-width="1"/>
+                                <line x1="52" y1="52" x2="58" y2="63" stroke="#fbbf24" stroke-width="1.3"/>
+                                <line x1="66" y1="52" x2="68" y2="63" stroke="#fbbf24" stroke-width="1.3"/>
+                                <line x1="82" y1="52" x2="80" y2="63" stroke="#fbbf24" stroke-width="1.3"/>
+                                <line x1="96" y1="52" x2="90" y2="63" stroke="#fbbf24" stroke-width="1.3"/>
+                                <!-- Wafer Map on Chuck -->
+                                <ellipse cx="74" cy="74" rx="44" ry="11" fill="#1e293b" stroke="#f59e0b" stroke-width="1.2"/>
+                                <circle cx="56" cy="74" r="2.5" fill="#10b981"/>
+                                <circle cx="65" cy="74" r="2.5" fill="#10b981"/>
+                                <circle cx="74" cy="74" r="2.5" fill="#10b981"/>
+                                <circle cx="83" cy="74" r="2.5" fill="#ef4444"/>
+                                <circle cx="92" cy="74" r="2.5" fill="#10b981"/>
+                                <text x="74" y="98" text-anchor="middle" fill="#94a3b8" font-size="6.2" font-family="monospace">PROBER · BINNING · STDF</text>
+                            </g>
+                        </svg>
+                    </div>
+
+                    <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+                        <div>
+                            <h3 class="text-base font-bold text-slate-100 group-hover:text-amber-400 transition-colors" data-i18n="title-test3">
+                                Wafer Process &amp; Wafer Sort — 晶圓製程與針測動畫影片
+                            </h3>
+                            <p class="text-xs text-slate-400 mt-2 leading-relaxed" data-i18n="desc-test3">
+                                兩部工程動畫影片：一步步解析從砂到晶圓製造（FEOL/BEOL 16 道製程）與晶圓針測（以 Advantest V93000 測試機、探針台/探針卡、STDF 與遠端除錯為例）。
+                            </p>
+                        </div>
+
+                        <div class="pt-3 border-t border-slate-800/80 flex items-center justify-between">
+                            <span class="text-[11px] font-mono text-slate-500">waferprocesstest</span>
+                            <div class="flex items-center gap-2">
+                                <button onclick="copyToClipboard('https://sinliongtoo.github.io/waferprocesstest/', this)" class="p-1.5 rounded-lg border border-slate-700/60 hover:border-slate-500 text-slate-400 hover:text-white text-xs transition-colors" title="複製連結 / Copy URL">
+                                    📋
+                                </button>
+                                <a href="https://sinliongtoo.github.io/waferprocesstest/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-amber-600 hover:bg-amber-500 text-white text-xs font-semibold transition-all">
                                     <span data-i18n="btn-open">開啟站台</span>
                                     <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
                                 </a>
@@ -2318,7 +2405,7 @@
                     github.com/SinLiongToo
                 </a>
                 <span>•</span>
-                <span class="text-emerald-400">● 19 Portals Active</span>
+                <span class="text-emerald-400">● 20 Portals Active</span>
             </div>
         </div>
     </footer>
@@ -2370,6 +2457,7 @@
                 "title-dev9": "LDMOS vs GaN · 射頻功率放大器電晶體動畫影片",
                 "title-test1": "半導體跨站測試覆蓋優化 SOP",
                 "title-test2": "半導體良率改善分析工具與實務方法論",
+                "title-test3": "Wafer Process & Wafer Sort — 晶圓製程與針測動畫影片",
                 "title-dash1": "CSV Parser for TP Release：測試程式發布與參數偏移分析儀表板",
                 "title-dash2": "Test Summary 良率、Bin 趨勢與 SBL 扣留率分析儀表板",
                 "title-dash3": "CQC 晶圓缺陷圖、COHA 檢驗與 PPM 趨勢儀表板",
@@ -2391,6 +2479,7 @@
                 "tag-dev9": "射頻功率 · LDMOS / GaN",
                 "tag-test1": "測試工程 · 跨站覆蓋 SOP",
                 "tag-test2": "製程良率 · 實務分析方法論",
+                "tag-test3": "晶圓製程 · 針測動畫解析",
                 "tag-dash1": "測試工程 · 程式發布驗證",
                 "tag-dash2": "良率工程 · 統計良率監控",
                 "tag-dash3": "晶圓品質 · 空間缺陷視覺化",
@@ -2412,6 +2501,7 @@
                 "desc-dev9": "互動式動畫影片解析射頻功率放大器兩大主力電晶體 Si LDMOS 與 GaN HEMT 的結構、2DEG 載子物理、製程、Doherty 架構與應用頻段（附中英雙語字幕與旁白）。",
                 "desc-test1": "晶圓針測 (CP/Wafer Sort)、封裝成品測試 (FT)、系統級測試 (SLT) 之間故障模型互補覆蓋、測試時間縮減與防漏指南。",
                 "desc-test2": "晶圓圖缺陷群聚辨識、帕雷托分析 (Pareto 80/20)、帕松模型 (Poisson Yield Model)、根本原因分析 (RCA) 與良率爬坡實戰。",
+                "desc-test3": "兩部工程動畫影片：一步步解析從砂到晶圓製造（FEOL/BEOL 16 道製程）與晶圓針測（以 Advantest V93000 測試機、探針台/探針卡、STDF 與遠端除錯為例）。",
                 "desc-dash1": "專為半導體測試程式 (TP) 發布打造的 Sanity Check 與參數偏移分析儀表板：支援跨版本 CSV 測試紀錄快速對比、測試項目自動配對、Cat A/B/C 參數飄移檢測與 Cpk < 1.67 風險預警。",
                 "desc-dash2": "整合半導體測試摘要 (Test Summary) 的跨批次良率趨勢、Bin 分佈統計與 SBL (Statistical Bin Limit) 扣留率監控：即時辨識異常批次、Fail Bin 帕雷托分析與良率波動成因追蹤。",
                 "desc-dash3": "客戶端純前端晶圓缺陷地圖檢視器 (Client-side Wafer Viewer)：解析缺陷 CSV 檔案，動態呈現晶圓級與 Die 內部缺陷微觀分佈 (COHA/CQC)，結合缺陷分類帕雷托與 PPM 趨勢追蹤。",
@@ -2432,7 +2522,7 @@
                 "hero-title": "Masa Hsin-Lung Tu <span class='bg-gradient-to-r from-sky-400 via-indigo-300 to-emerald-400 bg-clip-text text-transparent'>Engineering & Innovation Portal</span>",
                 "hero-desc": "Integrated engineering hub spanning Semiconductor Physics ➔ Circuit & Chip Architecture ➔ Test Coverage & Yield Engineering ➔ Lean Six Sigma Management ➔ Enterprise Agentic AI & Financial OpEx Strategy.",
                 "search-placeholder": "Find (Radar, PMIC, Yield, SBL, Defect, OpEx, FDE...)",
-                "filter-all": "All (19)",
+                "filter-all": "All (20)",
                 "filter-cv": "I. CV & Lean Six Sigma",
                 "filter-device": "II-A. Device & Circuit Systems",
                 "filter-test": "II-B. Test & Yield Improvement",
@@ -2464,6 +2554,7 @@
                 "title-dev9": "LDMOS vs GaN · RF Power Amplifier Transistor Animation",
                 "title-test1": "Semiconductor Test Coverage SOP",
                 "title-test2": "Semiconductor Yield Improvement Playbook",
+                "title-test3": "Wafer Process & Wafer Sort — Animated Explainers",
                 "title-dash1": "CSV Parser for TP Release & Sanity Shift Dashboard",
                 "title-dash2": "Test Summary Yield, Bin Trend & SBL Hold Rate Dashboard",
                 "title-dash3": "CQC Defect Map, COHA & PPM Trend Dashboard",
@@ -2485,6 +2576,7 @@
                 "tag-dev9": "RF Power · LDMOS / GaN",
                 "tag-test1": "Test Engineering · SOP",
                 "tag-test2": "Foundry Yield · Methodology",
+                "tag-test3": "Wafer Process · Wafer Sort",
                 "tag-dash1": "Test Engineering · TP Release",
                 "tag-dash2": "Yield Engineering · SBL Control",
                 "tag-dash3": "Wafer Quality · Defect Viewer",
@@ -2506,6 +2598,7 @@
                 "desc-dev9": "Animated visual explainer comparing Si LDMOS and GaN HEMT RF power amplifier transistors—covering device structure, 2DEG physics, fabrication, Doherty architecture, and frequency bands.",
                 "desc-test1": "Multi-stage test coverage optimization across Wafer Sort (CP), Final Test (FT), and System Level Test (SLT) with test-time reduction.",
                 "desc-test2": "Wafer map spatial defect clustering, Pareto 80/20 analysis, Poisson yield models, root cause analysis (RCA), and rapid yield ramp.",
+                "desc-test3": "Two animated explainers following a wafer step by step through the fab (16 FEOL/BEOL steps) and opening up wafer sort with the Advantest V93000, prober/probe card, STDF, and remote debug.",
                 "desc-dash1": "Executive sanity check and test parameter shift analyzer for semiconductor Test Program (TP) release: compares test log CSVs across revisions, detects Cat A/B/C shifts, and highlights Cpk < 1.67 risks.",
                 "desc-dash2": "Production lot-by-lot yield trend, bin distribution, and Statistical Bin Limit (SBL) hold rate analyzer: tracks abnormal lots, fail bin Pareto rankings, and production quality drift.",
                 "desc-dash3": "Client-side wafer defect map viewer & COHA analyzer: visualizes die-level and in-die defect spatial coordinates from CSV logs, with defect classification Pareto and defect PPM trend tracking.",

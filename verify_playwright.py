@@ -27,6 +27,7 @@ def run_verification():
         transistor_title_zh = page.locator('[data-i18n="title-dev7"]').text_content().strip()
         soi_title_zh = page.locator('[data-i18n="title-dev8"]').text_content().strip()
         rfpa_title_zh = page.locator('[data-i18n="title-dev9"]').text_content().strip()
+        wafer_title_zh = page.locator('[data-i18n="title-test3"]').text_content().strip()
         print(f"Yield Title (ZH): {yield_title_zh}")
         print(f"Test Title (ZH): {test_title_zh}")
         print(f"Financial Title (ZH): {financial_title_zh}")
@@ -34,6 +35,7 @@ def run_verification():
         print(f"Transistor Title (ZH): {transistor_title_zh}")
         print(f"BCD-SOI Title (ZH): {soi_title_zh}")
         print(f"RF PA Title (ZH): {rfpa_title_zh}")
+        print(f"Wafer Process & Sort Title (ZH): {wafer_title_zh}")
         assert "良率" in yield_title_zh, "Failed: Chinese title for Yield not found"
         assert "測試" in test_title_zh, "Failed: Chinese title for Test not found"
         assert "財務" in financial_title_zh, "Failed: Chinese title for Financial not found"
@@ -41,10 +43,11 @@ def run_verification():
         assert "電晶體" in transistor_title_zh, "Failed: Chinese title for Transistor not found"
         assert "BCD-SOI" in soi_title_zh, "Failed: Chinese title for BCD-SOI not found"
         assert "GaN" in rfpa_title_zh, "Failed: Chinese title for RF PA LDMOS vs GaN not found"
+        assert "晶圓製程" in wafer_title_zh, "Failed: Chinese title for Wafer Process & Sort not found"
 
         total_cards_zh = page.locator('article.portal-card').count()
         print(f"Total cards found: {total_cards_zh}")
-        assert total_cards_zh == 19, f"Expected 19 cards, got {total_cards_zh}"
+        assert total_cards_zh == 20, f"Expected 20 cards, got {total_cards_zh}"
 
         # 2. Click Language Toggle to English
         print("\n--- 2. Toggling Language to English ---")
@@ -81,9 +84,9 @@ def run_verification():
         assert "SBL Hold Rate" in dash2_title_en, "Expected 'SBL Hold Rate' in title"
         assert "CQC Defect Map" in dash3_title_en, "Expected 'CQC Defect Map' in title"
 
-        # Check all 19 card titles in EN
+        # Check all 20 card titles in EN
         titles = page.locator('article h3').all_text_contents()
-        print(f"\nAll 19 Card Titles in English:")
+        print(f"\nAll 20 Card Titles in English:")
         for idx, t in enumerate(titles, 1):
             t_clean = t.strip()
             has_chinese = bool(chinese_char_pattern.search(t_clean))
@@ -93,7 +96,7 @@ def run_verification():
         # Check result count badge in EN
         badge_en = page.locator("#resultCountBadge").text_content().strip()
         print(f"Badge in EN: {badge_en}")
-        assert "19 Items" in badge_en, f"Expected '19 Items' in badge, got {badge_en}"
+        assert "20 Items" in badge_en, f"Expected '20 Items' in badge, got {badge_en}"
 
         page.screenshot(path="playwright_en_verification.png", full_page=True)
 
@@ -107,6 +110,13 @@ def run_verification():
 
         page.fill("#searchInput", "")
         page.wait_for_timeout(200)
+
+        # Test Category 02-B Test & Yield Filter
+        page.click('[data-filter="cat-test"]')
+        page.wait_for_timeout(250)
+        test_visible = page.locator('article:visible').count()
+        print(f"Filter 'cat-test' -> visible cards: {test_visible}")
+        assert test_visible == 3, f"Expected 3 cards visible for 'cat-test', got {test_visible}"
 
         # Test Category 03 Dashboards Filter
         page.click('[data-filter="cat-dashboards"]')
@@ -127,7 +137,7 @@ def run_verification():
         page.wait_for_timeout(200)
         all_visible = page.locator('article:visible').count()
         print(f"Filter 'all' -> visible cards: {all_visible}")
-        assert all_visible == 19, f"Expected 19 cards visible for 'all', got {all_visible}"
+        assert all_visible == 20, f"Expected 20 cards visible for 'all', got {all_visible}"
 
         # 4. Test Theme Toggle & Light Mode Contrast
         print("\n--- 4. Testing Theme Toggle & Light Mode Contrast ---")
@@ -161,7 +171,7 @@ def run_verification():
         assert "財務" in financial_title_zh_again
 
         browser.close()
-        print("\nALL 19 CARDS, CATEGORY FILTERS, AND LIGHT MODE TESTS PASSED SUCCESSFULLY! ✅")
+        print("\nALL 20 CARDS, CATEGORY FILTERS, AND LIGHT MODE TESTS PASSED SUCCESSFULLY! ✅")
 
 if __name__ == '__main__':
     run_verification()
